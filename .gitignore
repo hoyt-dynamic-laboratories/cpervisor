@@ -1,0 +1,18 @@
+# Rust build output
+/target/
+
+# CPERVISOR runtime state
+/cpervisor.log
+/cpervisor.raw.log
+/hrs.json
+/hrs.*.json
+
+# Build-generated tool inventory
+/tools.generated.json
+
+# CPERVISOR temporary files
+.cpervisor.tmp.*
+.cpervisor-web-*.headers
+
+# Accidental root-level packaged binary
+/cpervisor

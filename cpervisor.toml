@@ -1,0 +1,23 @@
+[ui]
+cockpit = true
+# false for persistent bare terminal mode, or press F4 while running toggle
+
+[agent]
+instructions_file = "instructions.md"
+
+# Example custom model profiles.
+# Uncomment and adjust to match your inference server.
+
+# [profiles.nemo3]
+# endpoint = "http://127.0.0.1:8081/v1/chat/completions"
+# model = "nemotron-3-super-120b-q4_k"
+
+# [profiles.nemo3-ultra]
+# endpoint = "http://127.0.0.1:8082/v1/chat/completions"
+# model = "nemotron-3-ultra-550b-a55b-ud-iq2_m"
+
+[web]
+enabled = true
+
+[web.search]
+providers = ["brave", "bing", "google"]

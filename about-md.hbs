@@ -1,0 +1,31 @@
+# Third-Party Notices
+
+CPERVISOR incorporates third-party software distributed
+under the licenses reproduced below.
+
+This document was generated using cargo-about.
+
+## License overview
+
+{{#each overview}}
+- {{name}} ({{id}})
+{{/each}}
+
+{{#each licenses}}
+---
+
+## {{name}} ({{id}})
+
+### Applicable dependencies
+
+{{#each used_by}}
+- {{crate.name}} v{{crate.version}}
+{{/each}}
+
+### License text
+
+~~~text
+{{{text}}}
+~~~
+
+{{/each}}
