@@ -7,7 +7,6 @@
 cpervisor
 
 inference for the rest of us 
-
 |/-\|\-/|/-\|\-/|
 ```
 Version 0.3.14 - Never Fail Silently
