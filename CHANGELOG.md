@@ -38,7 +38,7 @@ cpervisor is a lightweight, persistent agent harness built to make local AI infe
 - **0.3.13m** — Served as the first full-build audit baseline, exposing concrete security, cancellation, history-growth, terminal-output, web, and transcript-performance defects that drove the `n` recovery work.
 
 ## 2026-11-16
-- **0.3.13b–l** — Individual deltas lost, rapid minor changes ocurring during this phase.
+- **0.3.13b–l** — Individual deltas lost, rapid minor changes occurred during this phase.
 - **0.3.13a** — Applied the color-lab v0.36 palette across the UI and replaced the ticker candidates with a nine-cell bidirectional Predator running at 333 ms per step, active in ANSI 196 and frozen dormant in ANSI 88.
 
 ## 2026-11-15

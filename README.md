@@ -12,18 +12,18 @@ inference for the rest of us
 Version 0.3.14 - Never Fail Silently
 
 ## What is it?
-cpervisor was born out of the need for a very lightweight harness because all I had was an old 720 power edge server with two 8 core Xeon CPUs and way to much ram for anything else. It was was purchased back in the day to solve PIO Solver trees, something adjacent to LLMs in their need for lots of RAM. The more ram, the more intricate the generated trees.
+cpervisor was born out of the need for a very lightweight harness because all I had was an Dell PowerEdge R720 server with two 8 core Xeon CPUs and way too much RAM for anything else. It was purchased back in the day to solve PIO Solver trees, something adjacent to LLMs in their need for lots of RAM. The more RAM, the more intricate the generated trees.
 
 OpenCode was tested but it was too slow to be practically used (on my CPU only server). I have always been a fan of Codex, it is written very performantly in rust and runs natively, however even it had extra features that amounted to more system overhead.
 
-I needed something that talked to llama and gave the model tools to interact with its world. During my search I realized this did not seem to exist, because more is always better. So cpervisor was born, and naturally written in rust, because harnessing rogue agents is difficult enough without having to contend with an army of c memory daemons.
+I needed something that talked to llama and gave the model tools to interact with its world. During my search I realized this did not seem to exist, because more is always better. So cpervisor was born, and naturally written in rust, because harnessing rogue agents is difficult enough without having to contend with an army of C memory daemons.
 
 Simplify and add lightness; a core design principle for all low hp hardware.
 
 ## Accessibility as a core feature
-cpervisor is about democratization of access to inference. I have run 500B-paramater models on a machine with only CPU and 96 gb of sys ram NOT Vram, and while it is slow, it is usable. So with democratization of access being a central objective, accessibility must naturally be a first class feature.
+cpervisor is about democratization of access to inference. I have run 500B-parameter models on a machine with only CPU and 96 GB of system RAM, not VRAM, and while it is slow, it is usable. So with democratization of access being a central objective, accessibility must naturally be a first-class feature.
 
-During development of cpervisor, I somehow veered onto accessibility concerns that some users may have. While researching how to make software accessible, I found one of the main requests in more mature projects was bare terminal mode, reduction of spinny fidgets like predator ticker, and reduction / elimination of screen redraws.
+During development of cpervisor, I somehow veered onto accessibility concerns that some users may have. While researching how to make software accessible, I found one of the main requests in more mature projects was bare terminal mode, reduction of spinny fidgets like predator ticker, and reduction or elimination of screen redraws.
 
 I also realized that I was wasting precious compute on making the TUI pretty while the main objective was always to be as imperceptible to the system as possible; just provide an agent interface between the user and the llama model, and get the heck out of the way.
 
@@ -32,7 +32,7 @@ So F4 mode was developed as my humble attempt to write more accessible software 
 Bare-terminal mode can also be made the default in cpervisor.toml by setting [ui] cockpit to false. That's it. No ASCII, no cockpit redraws, no spinning fidgets.
 
 ## The cockpit
-There is system time, a run clock that counts how long the last turn took, real time and avg tok generation rate, and a little ticker called "the predator ticker" to let you know system is not hung. In F4 mode the ticker gives way to `COLLATING` and the terminal handles transcript. After a successful turn, the terminal prints `READY FOR INQUIRY`.
+The cockpit displays system time, a run clock that counts how long the last turn took, real-time and averageg token-generation rates, and a little ticker called "the predator ticker" to let you know system has not hung. In F4 mode the ticker gives way to `COLLATING` and the terminal handles the transcript. After a successful turn, the terminal prints `READY FOR INQUIRY`.
 
 ## Agent tools
 An agent is just a chatbot if it doesn't have tools. But the tools were kept intentionally limited in count but broad in scope. This reduces resource overhead while still allowing the model to be capable of performing effectively all tasks.
@@ -69,6 +69,8 @@ The ROM in the name is literal at the agent boundary: the harness appends the re
 
 ## License
 cpervisor is free software distributed under the GNU General Public License, version 2. See [LICENSE](LICENSE.md).
+
+Third-party dependency licenses and copyright notices are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 
 **cpervisor**

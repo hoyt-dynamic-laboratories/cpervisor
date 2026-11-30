@@ -207,7 +207,7 @@ Both cockpit and bare-terminal operation are supported. Terminal-specific render
 - Agent tools operate with the permissions of the operating-system user running cpervisor. The harness is not a security sandbox.
 - Model behavior, tool-call reliability and inference performance depend on the selected model and llama.cpp configuration.
 - HRS consumes model context as execution history accumulates.
-- While this harness facilitates inference on older CPU only machines, if you do not have enough sys RAM to fully load the model weights, you will need NVME to have any practical usability. The HDD bottleneck is undefeated.
+- While this harness facilitates inference on older CPU-only machines, if you do not have enough system RAM to fully load the model weights, you will need NVMe to have any practical usability. The HDD bottleneck is undefeated.
 
 ## 10. Known bugs
 
