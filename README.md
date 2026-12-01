@@ -1,5 +1,5 @@
 
-cpervisor
+# cpervisor
 - is a lightweight harness written in rust targeting CPU servers local or remote
 - is model agnostic
 - currently ships with a llama adapter
@@ -80,7 +80,7 @@ cpervisor is free software distributed under the GNU General Public License, ver
 Third-party dependency licenses and copyright notices are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 
-**cpervisor**
+## cpervisor
 There are many ways to put an agent around a language model.
 
 Many of them arrive with a framework, a service stack, a database, a browser runtime, an event system, several abstraction layers, and an implicit demand for serious horsepower.
