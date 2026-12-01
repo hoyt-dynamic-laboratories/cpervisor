@@ -1,7 +1,0 @@
-{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QThe terminal takes ownership of the transcript and scrollback.\\E$"}
-{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QBare-terminal mode can also be made the default in cpervisor.toml by setting ui cockpit to false.\\E$"}
-{"rule":"COMMA_COMPOUND_SENTENCE","sentence":"^\\QOpenCode was tested but it was too slow to be practically used (on my CPU only server).\\E$"}
-{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QWhile researching how to make software accessible, I found one of the main requests in more mature projects was bare terminal mode, reduction of spinny fidgets like predator ticker, and reduction or elimination of screen redraws.\\E$"}
-{"rule":"PHRASE_REPETITION","sentence":"^\\QThe cockpit\nThe cockpit displays system time, a run clock that counts how long the last turn took, real-time and average token-generation rates, and a little ticker called \"the predator ticker\" to let you know system has not hung.\\E$"}
-{"rule":"COPYRIGHT","sentence":"^\\QCopyright (C) 2026 Hoyt Dynamic Laboratories\\E$"}
-{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\Qcpervisor was born out of the need for a very lightweight harness because all I had was a Dell PowerEdge R720 server with two 8 core Xeon CPUs and way too much RAM for anything else.\\E$"}

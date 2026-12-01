@@ -16,3 +16,4 @@
 
 # Accidental root-level packaged binary
 /cpervisor
+/.vscode/
