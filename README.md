@@ -1,3 +1,10 @@
+
+cpervisor
+- is a lightweight harness written in rust targeting CPU servers local or remote
+- is model agnostic
+- currently ships with a llama adapter
+
+
 ```text
    ______ ____  ___________    ___________ ____  ____
   / ____// __ \/ ____/ __ \ |  / /  _/ ___// __ \/ __ \
@@ -11,8 +18,8 @@ inference for the rest of us
 ```
 Version 0.3.14 - Never Fail Silently
 
-## What is it?
-cpervisor was born out of the need for a very lightweight harness because all I had was an Dell PowerEdge R720 server with two 8 core Xeon CPUs and way too much RAM for anything else. It was purchased back in the day to solve PIO Solver trees, something adjacent to LLMs in their need for lots of RAM. The more RAM, the more intricate the generated trees.
+## What is cpervisor?
+cpervisor was born out of the need for a very lightweight harness because all I had was a Dell PowerEdge R720 server with two 8 core Xeon CPUs and way too much RAM for anything else. It was purchased back in the day to solve PIO Solver trees, which needed lots of RAM like LLMs.
 
 OpenCode was tested but it was too slow to be practically used (on my CPU only server). I have always been a fan of Codex, it is written very performantly in rust and runs natively, however even it had extra features that amounted to more system overhead.
 
@@ -27,12 +34,12 @@ During development of cpervisor, I somehow veered onto accessibility concerns th
 
 I also realized that I was wasting precious compute on making the TUI pretty while the main objective was always to be as imperceptible to the system as possible; just provide an agent interface between the user and the llama model, and get the heck out of the way.
 
-So F4 mode was developed as my humble attempt to write more accessible software and squeeze every last tok/s out of my server. Pressing F4 switches between the cockpit and bare-terminal operation, removing live metrics, the predator ticker, and cockpit redraws. The terminal takes ownership of the transcript and scrollback. Performance metrics are still printed at the end of each turn, and F4 can bring the cockpit back whenever real-time metrics are useful.
+So F4 mode was developed as my humble attempt to write more accessible software and squeeze every last token/s out of my server. Pressing F4 switches between the cockpit and bare-terminal operation, removing live metrics, the predator ticker, and cockpit redraws. The terminal takes ownership of the transcript and scrollback. Performance metrics are still printed at the end of each turn, and F4 can bring the cockpit back whenever real-time metrics are useful.
 
 Bare-terminal mode can also be made the default in cpervisor.toml by setting [ui] cockpit to false. That's it. No ASCII, no cockpit redraws, no spinning fidgets.
 
 ## The cockpit
-The cockpit displays system time, a run clock that counts how long the last turn took, real-time and averageg token-generation rates, and a little ticker called "the predator ticker" to let you know system has not hung. In F4 mode the ticker gives way to `COLLATING` and the terminal handles the transcript. After a successful turn, the terminal prints `READY FOR INQUIRY`.
+The cockpit displays system time, a run clock that counts how long the last turn took, real-time and average token-generation rates, and a little ticker called "the predator ticker" to let you know system has not hung. In F4 mode the ticker gives way to `COLLATING` and the terminal handles the transcript. After a successful turn, the terminal prints `READY FOR INQUIRY`.
 
 ## Agent tools
 An agent is just a chatbot if it doesn't have tools. But the tools were kept intentionally limited in count but broad in scope. This reduces resource overhead while still allowing the model to be capable of performing effectively all tasks.
